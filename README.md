@@ -2,7 +2,7 @@
 
 ## Download
 
-**[Download the IdleMonster launcher](https://github.com/Meltzar/IdleMonster_Releases/releases/latest/download/IdleMonsterLauncher.zip)** (Windows 10 or 11)
+**[Download the IdleMonster launcher](https://github.com/Meltzar/IdleMonster-Releases/releases/latest/download/IdleMonsterLauncher.zip)** (Windows 10 or 11)
 
 1. Unzip it into a folder of your choice, for example `Documents\IdleMonster`.
 2. Run `IdleMonsterLauncher.exe`. It downloads the game the first time, then keeps it up to date.

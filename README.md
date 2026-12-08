@@ -1,5 +1,3 @@
-# IdleMonster-Releases
-
 # IdleMonster
 
 ## Download
